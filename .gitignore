@@ -1,0 +1,20 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+Backend/.env
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js generated files
+node_modules/
+dist/
+
+# Student uploaded documents
+Backend/uploads/documents/*
+!Backend/uploads/documents/.gitkeep
